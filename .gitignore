@@ -1,0 +1,29 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# DaVinci Resolve temporary files
+.cache/
+CacheClip/
+ProxyMedia/
+OptimizedMedia/
+
+# Blender temporary files
+*.blend1
+*.blend2
+__pycache__/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Large media files - keep original media outside Git
+*.mp4
+*.mov
+*.mxf
+*.avi
+*.wav
+*.mp3
+*.flac
