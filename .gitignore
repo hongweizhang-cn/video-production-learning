@@ -27,3 +27,16 @@ __pycache__/
 *.wav
 *.mp3
 *.flac
+
+# 图像与参考截图（保持仓库纯文本化）
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# 剪辑软件工程与缓存
+*.prproj
+*.fcpxml
+*.drp
+.DS_Store
