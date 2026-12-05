@@ -25,7 +25,6 @@
 ```text
 google-flow/
 ├── README.md                          # 课程总览与进度打卡
-├── .gitignore                         # 屏蔽本地视频/图片/剪辑工程等大文件
 ├── 01-foundations/                    # 阶段一：工作台认知与基础生成
 ├── 02-cinematography-prompts/         # 阶段二：导演级提示词与镜头语言
 ├── 03-consistency-control/            # 阶段三：角色与场景一致性控制
